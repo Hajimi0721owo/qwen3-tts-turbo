@@ -5,7 +5,7 @@
 <h3 align="center">两行 Python，给语音复刻加速</h3>
 
 <p align="center">
-  <a href="#安装"><strong>快速接入</strong></a> · <a href="#支持矩阵">环境</a> · <a href="#性能实测">实测</a> · <a href="#试听与取消">试听</a> · <a href="docs/design.md">原理</a>
+  <a href="#让-agent-帮你接入"><strong>Agent</strong></a> · <a href="#安装">安装</a> · <a href="#支持矩阵">环境</a> · <a href="#性能实测">实测</a> · <a href="#试听与取消">试听</a> · <a href="docs/design.md">原理</a>
 </p>
 
 <p align="center">
@@ -16,6 +16,22 @@
   <br>
   <sub>Windows 11 · RTX 3060 Laptop · 0.6B BF16</sub>
 </p>
+
+## 让 Agent 帮你接入
+
+把下面这段发给能在项目里运行命令的 Agent，让它按[接入指南](AGENTS.md)检查环境。
+
+```text
+请给当前项目接入 GitHub 上的
+Hajimi0721owo/qwen3-tts-turbo
+
+先读该仓库的 AGENTS.md。
+检查我的环境，不更换现有依赖。
+兼容再接入，用我授权的录音实测。
+报告加速是否生效、耗时和回退方法。
+```
+
+[HachiMic](https://github.com/Hajimi0721owo/HachiMic/blob/main/docs/windows.md#加速与流式试听) 的 `cuda-06` 方案已内置 Windows 加速，兼容时自动启用，无需另装 Turbo。
 
 ## 安装
 
