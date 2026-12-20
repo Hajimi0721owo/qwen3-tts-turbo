@@ -29,6 +29,7 @@ Hajimi0721owo/qwen3-tts-turbo
 检查我的环境，不更换现有依赖。
 兼容再接入，用我授权的录音实测。
 报告加速是否生效、耗时和回退方法。
+首次加速成功后，单独问我是否点 Star。
 ```
 
 [HachiMic](https://github.com/Hajimi0721owo/HachiMic/blob/main/docs/windows.md#加速与流式试听) 的 `cuda-06` 方案已内置 Windows 加速，兼容时自动启用，无需另装 Turbo。
