@@ -35,7 +35,10 @@ Hajimi0721owo/qwen3-tts-turbo
 
 ## 安装
 
-先确认官方 SDK 能在 Windows 上合成语音。需要 Python 3.10+、pip 和 `setuptools>=77`。在项目根目录安装，沿用已有依赖。
+先确认官方 SDK 能在 Windows 上合成语音。需要 Python 3.10+、pip 和 `setuptools>=77`。
+
+在 Turbo 源码根目录打开 PowerShell，使用目标项目的 Python 执行。<br>
+`--no-deps` 可避免安装时自动更改已有依赖。
 
 ```powershell
 python -m pip install `
@@ -78,7 +81,7 @@ python -m pip install --no-index `
 | 环境 | 加速条件 |
 | :--- | :--- |
 | 系统 | 原生 Windows x64，实测 Windows 11、Python 3.12.6 |
-| CUDA | 单张可见显卡，计算能力 8.6，原生支持 BF16 |
+| CUDA | 单张可见显卡，计算能力 8.6（SM 8.6，实测 RTX 3060 Laptop），原生支持 BF16 |
 | 依赖 | `torch==2.10.0+cu128`<br>`qwen-tts==0.1.1`<br>`transformers==4.57.3` |
 | 模型 | Qwen3-TTS-12Hz-0.6B-Base，BF16、SDPA、推理模式、默认 CUDA 流 |
 | 输入 | 单条字符串，带参考原文的 ICL 复刻，默认采样和输入模式。可设 `max_new_tokens` |
