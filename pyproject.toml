@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-tts-turbo"
+version = "0.1.0"
+description = "Windows CUDA Graph acceleration for voice cloning with a loaded Qwen3-TTS 0.6B Base model"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+# Source availability and package-index publication are separate decisions.
+classifiers = ["Private :: Do Not Upload"]
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["qwen_tts_turbo"]
+namespaces = false
