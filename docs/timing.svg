@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="240" viewBox="0 0 1140 240" role="img" aria-labelledby="title desc">
+  <title id="title">合成 9.60 秒语音，Turbo 提速 7.93 倍</title>
+  <desc id="desc">RTX 3060 Laptop 6 GiB，Qwen3-TTS 0.6B Base BF16。三次热运行的中位数：官方 SDK 32.60 秒，Turbo 4.11 秒。横条长度与耗时成正比。</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".15">
+      <stop stop-color="#d9faf2"/>
+      <stop offset=".52" stop-color="#e7f5fd"/>
+      <stop offset="1" stop-color="#eeeffd"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="1" y2=".45">
+      <stop stop-color="#145170"/>
+      <stop offset="1" stop-color="#036e64"/>
+    </linearGradient>
+    <linearGradient id="fast">
+      <stop stop-color="#007e81"/>
+      <stop offset="1" stop-color="#08ab99"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #paper stop:first-child { stop-color: #102c31; }
+      #paper stop:nth-child(2) { stop-color: #0d1d2b; }
+      #paper stop:last-child { stop-color: #191b33; }
+      #ink stop:first-child { stop-color: #9dffe8; }
+      #ink stop:last-child { stop-color: #5aead4; }
+      #fast stop:first-child { stop-color: #68ddeb; }
+      #fast stop:last-child { stop-color: #75f6cf; }
+      g { fill: #e0faf8; }
+      text[fill="#4c5874"], text[fill="#394661"] { fill: #d9e0ff; }
+      text[fill="#006863"] { fill: #7cf7dc; }
+      rect[fill="#d6e3f4"] { fill: #283853; }
+      rect[fill="#7e8fb6"] { fill: #9caad9; }
+      path { stroke: #375362; }
+    }
+  </style>
+  <rect width="1140" height="240" rx="20" fill="url(#paper)"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#162e40">
+    <text x="36" y="137" font-size="132" font-weight="bold" letter-spacing="-7" fill="url(#ink)">7.93<tspan dx="8" font-size="110">×</tspan></text>
+    <text x="45" y="193" font-size="29" font-weight="600">合成 9.60 秒语音</text>
+    <path d="M374 40v160" stroke="#aac5d1" stroke-width="1.5"/>
+    <g font-size="28" font-weight="600">
+      <text x="415" y="93" fill="#4c5874">SDK</text>
+      <text x="415" y="167" fill="#006863">Turbo</text>
+      <text x="1092" y="93" text-anchor="end" fill="#394661">32.60 s</text>
+      <text x="1092" y="167" text-anchor="end" fill="#006863">4.11 s</text>
+    </g>
+    <!-- Both rows have the same baseline and use 13 SVG units per second. -->
+    <rect x="525" y="67" width="423.8" height="32" rx="6" fill="#7e8fb6"/>
+    <rect x="525" y="141" width="423.8" height="32" rx="6" fill="#d6e3f4"/>
+    <rect x="525" y="141" width="53.43" height="32" rx="6" fill="url(#fast)"/>
+  </g>
+</svg>

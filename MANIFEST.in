@@ -1,2 +1,2 @@
-include docs/benchmark.svg docs/turbo.svg docs/design.md docs/validation.md
+include docs/benchmark.svg docs/timing.svg docs/turbo.svg docs/design.md docs/validation.md
 include examples/clone.py benchmarks/compare.py tests/gpu_check.py
