@@ -5,6 +5,10 @@
 <h3 align="center">两行 Python，给语音复刻加速</h3>
 
 <p align="center">
+  <strong>中文</strong> | <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
   <a href="#让-agent-帮你接入"><strong>Agent</strong></a> · <a href="#安装">安装</a> · <a href="#支持矩阵">环境</a> · <a href="#性能实测">实测</a> · <a href="#试听与取消">试听</a> · <a href="docs/design.md">原理</a>
 </p>
 
